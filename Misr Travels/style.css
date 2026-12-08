@@ -1,0 +1,45 @@
+@font-face {
+    font-family:"Bebas_Neue";
+    src: url("Bebas_Neu/BebasNeue-Regular.ttf");
+}
+
+
+
+body {
+  background-color: #fbf5e6;
+  margin: 0;
+  font-family: "Timmana" و sans-serif;
+  padding: 5px;
+}
+
+h1 {
+  color: #9a6b12;
+  font-size: 36px;
+  margin: 20px 0;
+  font-family: "Bebas_Neue",serif;
+}
+
+.header {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  background-color: #f0dcae;
+  border-collapse: collapse;
+}
+
+td {
+  width: 25%;
+  padding: 2px;
+  vertical-align: middle;
+  font-size: 19px;
+}
+
+img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  
+}
